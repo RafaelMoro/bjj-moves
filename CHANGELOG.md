@@ -1,3 +1,9 @@
+## v0.11.1 (2026-12-12)
+
+### Pull Requests
+[#26](https://github.com/RafaelMoro/bjj-moves/pull/26) | feat: Add Dec 7 daily notes, single X and closed guard study notes
+
+
 ## v0.11.0 (2026-11-27)
 
 ### Pull Requests
