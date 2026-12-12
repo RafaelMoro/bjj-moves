@@ -74,6 +74,84 @@ export default function StudyNotesPage() {
             'Get outside his elbows to start transitioning to the back',
             'First battle for posture, then transition from neutral positions to dominant positions',
             'To pull him into closed guard: grip his head, put your right foot on his hip and throw your other leg onto his back. When he postures again, adjust to close the guard',
+            'To break the posture, hold his tricep and pull him into you so he posts on the mat',
+            'Open his legs by tangling your legs into his until they are wide open',
+            'Once the posture is broken, you can climb your legs onto his shoulders',
+            'Another sign of broken posture: access to his armpit with one arm crossed',
+          ]}
+        />
+        <Topic
+          title="Closed guard from seated position by John Danaher"
+          link="https://www.youtube.com/watch?v=ypi3ie6hKTI&t=885s"
+          tag="Both of you are seated"
+          steps={[
+            'Take a collar tie, for example with your right hand',
+            'Position your body to the side opposite the collar tie, the left in this example',
+            'Put your right foot on his hip',
+            'Push his hip with your foot and pull his head sideways to the mat. From here, take the back if possible or start climbing his torso',
+          ]}
+        />
+        <Topic
+          title="The best closed guard in BJJ by Roger Gracie"
+          link="https://www.youtube.com/watch?v=kPZh0ZZyZj0"
+          steps={[
+            'To stand up, he must grip your gi at chest height. If he grips too low, you can keep pulling him back in with your legs forever',
+            'Keep your legs active when he starts standing up to break his posture',
+            'When you break his posture, bring him in but redirect him to the sides: from there you can take the back',
+          ]}
+        />
+        <Topic
+          title="Understanding closed guard by Gordon Ryan"
+          steps={[
+            'Look for a two on one on his wrist, or hold his wrist and tricep',
+            'If his forearm is on your belly, pull the arm fully across to the opposite side, for example his right arm to your left',
+            'Use knee pulls: pull him towards you and scoop his wrists so his arms end up on top of you and you get underhooks',
+            'Control his posture with collar ties or your legs, and start looking for the arm triangle',
+          ]}
+        />
+      </DaySection>
+
+      <DaySection id="single-x" date="Single X">
+        <Topic
+          title="Playing single X"
+          link="https://www.youtube.com/watch?v=s56p7sV6qE4"
+          tag="Entry"
+          steps={[
+            'Grab his ankle and use it to pull your hips and body towards him, so you end up vertical to him',
+            'Your inside knee stops him from passing and mounting you',
+            'Your other foot goes to his hip',
+            "Hug his leg with your arm and elbow: your elbow stops him from using that leg to keep his balance",
+          ]}
+        />
+        <Topic
+          title="Back sweeps"
+          link="https://youtu.be/s56p7sV6qE4?si=dEkNwN3i48k-F6ag&t=245"
+          note="There are two: one where you control both his ankles with your hands, so he can't move his legs to keep his balance, and one where he steps his free leg back out of reach."
+          tag="When his free leg is out of reach"
+          steps={[
+            'Switch your inside knee',
+            "Put your instep where his hamstring ends and his glute begins, on the free leg, so he posts slower",
+            "When you push, he has no time to post with the free leg",
+          ]}
+        />
+        <Topic
+          title="When he removes the foot on his hip"
+          link="https://youtu.be/s56p7sV6qE4?si=NckGccAfyzSDdbdi&t=341"
+          note="If he actively defends and removes the pin of your foot on his hip, he can pass your guard. Counter by making him post his hands on the mat."
+          steps={[
+            'Put your instep where the glute ends and the hamstring begins, on the trapped leg, and pull him towards you so he falls forward and posts on his hands',
+            'If he steps with the free leg to keep his balance, sweep him with the hip foot and the inside knee',
+            'Or keep the tension with your instep on the hamstring of the free leg, and switch the other foot to the inside of his leg, towards the adductors: the foot stays hidden and you keep control',
+            'From there, push him up to make him post. When he posts, put the foot back on his hip, grab his other ankle and sweep him',
+          ]}
+        />
+        <Topic
+          title="Finishing the sweep"
+          link="https://youtu.be/s56p7sV6qE4?si=AWQPvgmh8WYusQxp&t=189"
+          note="Push his hips back with the inside knee and the leg on his hip. Then you have two options:"
+          steps={[
+            'Keep the pins with the hip foot and the inside knee as he falls, and go for an achilles lock',
+            'As he falls, take the foot off his hip and put it between his legs, bent, so you can post on your knee and go to guard passing',
           ]}
         />
       </DaySection>
