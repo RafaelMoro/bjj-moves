@@ -5,6 +5,9 @@ export const DAILY_JANUARY_2026_ROUTE = '/daily/jan-2026'
 export const DAILY_FEBRUARY_2026_ROUTE = '/daily/feb-2026'
 export const DAILY_OCTOBER_2026_ROUTE = '/daily/oct-2026'
 export const DAILY_NOVEMBER_2026_ROUTE = '/daily/nov-2026'
+export const DAILY_DECEMBER_2026_ROUTE = '/daily/dec-2026'
+export const STUDY_NOTES_ROUTE = '/notes/study'
+export const CLASS_NOTES_ROUTE = '/notes/class'
 
 export const PASSING_GUARD_ROUTE = '/basics/passing-guard';
 export const TRIANGLE_CHOKE_FROM_MOUNT_ROUTE = '/basics/mount/triangle-choke';
